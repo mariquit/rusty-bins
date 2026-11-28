@@ -31,3 +31,13 @@ gh release create dura-v0.1.0 --verify-tag --title 'dura v0.1.0' \
 ```
 
 Use a Linux x86-64 build environment for this asset. Check the resulting binary's glibc requirement against the documented minimum before publishing.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for checks and commit sign-off, [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community standards, and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
+
+## License
+
+Copyright (c) 2026 John Anthony Mariquit <john@mariquit.com>.
+
+The software is licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.

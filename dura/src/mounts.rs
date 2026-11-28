@@ -1,3 +1,6 @@
+// Copyright (c) 2026 John Anthony Mariquit <john@mariquit.com>
+// SPDX-License-Identifier: Apache-2.0
+
 use std::collections::{BTreeMap, HashMap};
 use std::ffi::OsString;
 use std::fs;

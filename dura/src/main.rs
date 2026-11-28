@@ -1,3 +1,6 @@
+// Copyright (c) 2026 John Anthony Mariquit <john@mariquit.com>
+// SPDX-License-Identifier: Apache-2.0
+
 mod mounts;
 mod scan;
 mod terminal;
